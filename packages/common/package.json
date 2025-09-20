@@ -1,0 +1,19 @@
+{
+  "name": "common",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "exports": {
+    "./shit": "./index.ts",
+    "./types": "./types.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "zod": "^4.1.9"
+  }
+}

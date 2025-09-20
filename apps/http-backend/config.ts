@@ -1,0 +1,1 @@
+export const JWT_SECRET = process.env.JWT_SECRET || "mujhe_secret_nahi_pata"
